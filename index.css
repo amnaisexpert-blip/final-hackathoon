@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-[#fbfcfa] text-ink antialiased; }
+@layer components {
+  .btn { @apply inline-flex items-center justify-center rounded-lg bg-pine px-4 py-2 text-sm font-semibold text-white transition hover:bg-pine-d focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron disabled:opacity-50; }
+  .btn-ghost { @apply bg-transparent text-pine ring-1 ring-inset ring-line hover:bg-mist; }
+  .btn-danger { @apply bg-brick hover:bg-brick/90; }
+  .btn-sm { @apply px-3 py-1 text-xs; }
+  .input { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-sm focus:border-pine focus:outline-none focus:ring-2 focus:ring-pine/30; }
+  .card { @apply rounded-xl border border-line bg-white p-4 shadow-sm; }
+}
